@@ -4,7 +4,7 @@ https://dataworkshop.github.io/dw-cracow-project/
 
 ## Tematy projektów
 
-[[Project-Przepisy]]
+[[Projekt Przepisy]]
 
-[[Project-Polityka]]
+[[Projekt Polityka]]
 
