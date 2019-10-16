@@ -1,6 +1,6 @@
 
 Project pages:
-https://horizoncrafts.github.io/dw-cracow-project/
+https://dataworkshop.github.io/dw-cracow-project/
 
 ## Projekt "Tomato"
 
