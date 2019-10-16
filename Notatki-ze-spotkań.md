@@ -20,11 +20,11 @@ Pojawiły się między innymi następujące wnioski z rozmowy:
 
 Jako wnioski po spotkaniu ustaliliśmy wstępnie:
 - Do kolejnego spotkania (planowanego na 30 października 2019) w ramach zadania domowego zapoznajemy się z wprowadzeniem do Pythona i narzędzi ML zawartego w dwóch filmach:
-    *[Wprowadzenie techniczne do narzędzi uczenia maszynowego](https://www.youtube.com/watch?v=e7B0cSLZ5U0&feature) 
-    *[Pandas. Wprowadzenie techniczne do narzędzi uczenia maszynowego](https://www.youtube.com/watch?v=zRahH6LkY40&feature)
+* [Wprowadzenie techniczne do narzędzi uczenia maszynowego](https://www.youtube.com/watch?v=e7B0cSLZ5U0&feature) 
+* [Pandas. Wprowadzenie techniczne do narzędzi uczenia maszynowego](https://www.youtube.com/watch?v=zRahH6LkY40&feature)
 - Także do czasu kolejnego sopotkania zastanawiamy się nad tym jaki każdy z nas widzi cel dla proponowanych przez nas projektów
 - Na spotkaniu 30 października 2019 proponowany jest następujący plan działań:
-    * rozmowa o celach projektów (raczej krótka)
-    * wprowadzenie do narzędzia Git
-    * wprowadzenie do narzędzia Scrappy (scrapping stron internetowych)
-    * praca nad kodem do pobierania danych ze stron które są interesujące w ramach naszego projektu
+* rozmowa o celach projektów (raczej krótka)
+* wprowadzenie do narzędzia Git
+* wprowadzenie do narzędzia Scrappy (scrapping stron internetowych)
+* praca nad kodem do pobierania danych ze stron które są interesujące w ramach naszego projektu
