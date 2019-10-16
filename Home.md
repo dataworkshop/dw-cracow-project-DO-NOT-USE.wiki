@@ -11,3 +11,5 @@ https://dataworkshop.github.io/dw-cracow-project/
 ## Operacyjne
 
 [[Notatki ze spotkań]]
+
+[[Reguły]] no, kilka...
