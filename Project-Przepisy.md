@@ -1,4 +1,4 @@
-# Projekt "Przepisy"
+# "Przepisy"
 
 
 ## Problem
