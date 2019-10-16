@@ -8,3 +8,6 @@ https://dataworkshop.github.io/dw-cracow-project/
 
 [[Projekt Polityka]]
 
+## Operacyjne
+
+[[Notatki ze spotkań]]
