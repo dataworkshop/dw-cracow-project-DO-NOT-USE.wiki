@@ -1,6 +1,6 @@
-Wybieramy temat projektu do realizacji w ramach Krakoskiej Grupy Roboczej DataWorkshop. 
+Wybieramy temat projektu do realizacji w ramach Krakowskiej Grupy Roboczej DataWorkshop. 
 
-Dopuszczamy możliwość realizacji więcej niż jednego projektu równocześnie. W takim przypadku, zostaną utworzone dodatkowe repozytoria, jedno na projekt.
+Dopuszczamy możliwość realizacji więcej niż jednego projektu równocześnie. W takim przypadku (kiedy będzie taka potrzeba), zostaną utworzone dodatkowe repozytoria, jedno na projekt.
 
 ## Tematy projektów
 
