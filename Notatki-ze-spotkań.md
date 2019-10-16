@@ -26,5 +26,5 @@ Jako wnioski po spotkaniu ustaliliśmy wstępnie:
 - Na spotkaniu 30 października 2019 proponowany jest następujący plan działań:
     * rozmowa o celach projektów (raczej krótka)
     * wprowadzenie do narzędzia Git
-    * wprowadzenie do narzędzia Scrappy (scrapping stron internetowych)
+    * wprowadzenie do narzędzia Scrappy (scrapping stron internetowych) - poprowadzi Oleg, prezentacja w języku angielskim
     * praca nad kodem do pobierania danych ze stron które są interesujące w ramach naszego projektu
