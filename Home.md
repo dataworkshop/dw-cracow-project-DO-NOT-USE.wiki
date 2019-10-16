@@ -2,7 +2,9 @@
 Project pages:
 https://dataworkshop.github.io/dw-cracow-project/
 
-## Projekt "Tomato"
+## Tematy projektów
 
-## Projekt "Parliament"
+[[Project-Przepisy]]
+
+[[Project-Polityka]]
 
