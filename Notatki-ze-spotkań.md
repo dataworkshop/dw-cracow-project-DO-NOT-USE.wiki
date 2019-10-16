@@ -6,7 +6,7 @@ Notatkę sporządził Paweł, treść w trakcie przygotowywania (po zakończeniu
 Spotkanie miało na celu pierwsze ustalenia dotyczące projektu realizowanego w Krakowie. Wspólna realizacja projektu ma nas prowadzić do zwiększenia naszej wiedzy i praktyki związanej z Machine Learning i tematami pokrewnymi, a jeśli to możliwe ma się też przysłużyć innym. 
 
 Na spotkaniu zostały przedstawione dwa proponowane projekty:
-- [[Projekt Polityka]]
+- [[Polityka / głosowania Sejmu | Projekt Polityka]]
 - [[Przepisy kulinarne | Projekt Przepisy]]
 
 Podczas rozmowy zauważyliśmy że głosy za realizacją obu projektów rozkładają się dosyć równo (8 za Przepisami, 7 za Polityką) i że nie ma mocnej polaryzacji grupy. Zauważyliśmy też że pewne prace można wykonać niezależnie od wybranego projektu albo wręcz dla obu z nich (zbieranie danych, wstępna obróbka itd).
