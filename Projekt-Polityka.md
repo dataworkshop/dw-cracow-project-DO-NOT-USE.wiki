@@ -23,7 +23,18 @@ Extra: wystawić te dane przez API.
 
 | Kolumna | Typ | Opis |
 |---|---|---|
-| data | date | |
+| cadence | int | Numer kadencji |
+| sitting_id | int | Number posiedzenia |
+| voting_number | int | Numer głosowania w ramach posiedzenia |
+| voting_desc | str | Opis tematu głosowania |
+| date | date | Data dd-mm-yyyy |
+| time | time | Czas hh:mm:ss |
+| resolution_number | int | Numer uchwały lub innego druku |
+| resolution_desc | str | Opis uchwały |
+| party | str | Partia |
+| deputy | str | Imię i nazwisko posła |
+| vote | str | za/przeciw/wstrzymał się/nie głosował (for / against / abstained / did_not_vote) |
+|  |  |  |
 
 
 ## Data Science
