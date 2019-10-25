@@ -27,8 +27,8 @@ Extra: wystawić te dane przez API.
 | sitting_id | int | Number posiedzenia |
 | voting_number | int | Numer głosowania w ramach posiedzenia |
 | voting_desc | str | Opis tematu głosowania |
-| date | date | Data dd-mm-yyyy |
-| time | time | Czas hh:mm:ss |
+| voting_date | date | Data dd-mm-yyyy |
+| voting_time | time | Czas hh:mm:ss |
 | resolution_number | int | Numer uchwały lub innego druku |
 | resolution_desc | str | Opis uchwały |
 | party | str | Partia |
