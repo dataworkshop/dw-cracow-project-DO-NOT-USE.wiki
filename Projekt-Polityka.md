@@ -17,6 +17,15 @@ Dane mogą być odkładane na git do csv, lub bazy danych, może BQ?
 
 Extra: wystawić te dane przez API.
 
+## Struktury danych
+
+### Dane o głosowaniach
+
+| Kolumna | Typ | Opis |
+|---|---|---|
+| data | date | |
+
+
 ## Data Science
 
 - Przede wszystkim, możliwość zobaczenia detalicznej informacji o głosowaniach posłów. W jakich tematach się udziela, itp. Wizualizacje.
