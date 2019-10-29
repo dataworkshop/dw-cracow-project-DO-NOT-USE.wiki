@@ -87,19 +87,33 @@ Kiedy chcemy również pobrać informacje o gałęziach które zostały już usu
 
 `$ git fetch --prune`
 ### Pobieramy zmiany i dodajemy je do swojej kopi lokalnej
+Poleceniem które nie tylko pobierze informacje o zmianach ale również doda te zmiany do twojego lokalnego repozytorium jest:
+
 `$ git pull`
 ### Tworzymy swoją lokalną gałąź
+W celu rozpoczęcia pracy nad nową wersją utwórz lokalną gałąź na której wykonasz zmiany i będziesz mógł przedstawić je reszcie zespołu w postaci pull requestu.
 `$ git checkout -b new-branch-name`
+### Sprawdzamy jakie są zmiany
+W celu wyświetlenia listy zmienionych plików stosujemy
+
+`$ git status`
+
+a w celu zaprezentowania samych zmian
+
+`$ git diff`
+
 ### Dodajemy zmiany do lokalnej gałęzi
-`$ git add .`
+Po wykonaniu zmian trzeba dodać je do listy rzeczy które będą częścią nowej wersji (staging area)
+ 
+`$ git add .` - dodaje wszystkie zmiany jakie git wyśledził do staging area
 
-`$ git add -p`
+`$ git add -p` - uruchamia dodawanie zmian w formie interaktywnie, każda zmiana podlega osobnej decyzji
 
-`$ git commit`
+`$ git commit` - tworzy paczkę z naszych zmian znajdujących się w staging area jako pojedynczy przyrost wersji aplikacji
 
-`$ git commit -m "wiadomość"`
+`$ git commit -m "wiadomość"` - działa jak poprzednia komenda ale umożliwia podanie komentarzu do przyrostu wprost z wiersza poleceń
 
-`$ git commit --amend`
+`$ git commit --amend` - pozwala zmodyfikować ostatni przyrost, zarówno co do zmian zawartych w nim jak i wiadomości.
 
 ### Resetujemy stan lokalnej gałęzi
 
