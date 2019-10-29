@@ -134,13 +134,13 @@ Do pobrania zmian służy komenda
 
 pobiera ona zmiany i prezentuje informacje o tym które gałęzie się zmieniły. Uwaga komenda ta nie powoduje natychmiastowego zaaplikowania tych zmian na twoje lokalne gałęzie.
 
-* kiedy chcemy również pobrać informacje o gałęziach które zostały już usunięte używamy
+Kiedy chcemy również pobrać informacje o gałęziach które zostały już usunięte używamy
 
 `$ git fetch --prune`
 ### Pobieramy zmiany i dodajemy je do swojej kopi lokalnej
 `$ git pull`
 ### Tworzymy swoją lokalną gałąź
-
+`$ git checkout -b new-branch-name`
 ### Dodajemy zmiany do lokalnej gałęzi
 `$ git add .`
 
@@ -148,7 +148,7 @@ pobiera ona zmiany i prezentuje informacje o tym które gałęzie się zmieniły
 
 `$ git commit`
 
-`$ git commit -m`
+`$ git commit -m "wiadomość"`
 
 `$ git commit --amend`
 
@@ -162,6 +162,8 @@ pobiera ona zmiany i prezentuje informacje o tym które gałęzie się zmieniły
 `$ git fetch --prune`
 
 `$ git branch -vv`
+
+### Rozwiązujemy konflikty
 
 ### Tworzymy Pull request
 
