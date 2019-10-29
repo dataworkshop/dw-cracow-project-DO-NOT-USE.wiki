@@ -155,9 +155,23 @@ A następnie wyświetl informacje
 * master 70ccfdb [origin/master] Update README.md
 ```
 
-### Rozwiązujemy konflikty
+Gwiazdka `*` wskazuje aktualnie aktywną gałąź, następnie znajduje się nazwa gałęzi oraz najnowszy commit. W nawiasach `[...]` znajduje się informacja: 
+- nazwa zdalnej gałęzi jeśli istnieje
+- informacja o różnicy pomiędzy wersją lokalną a zdalną, jeśli istnieje.
 
+I na końcu jest komunikat ostatniego commitu.
+
+Jeśli zmiany znajdują się zarówno na serwerze zdalnym jak i u Ciebie lokalnie to zmiany z serwera mają pierwszeństwo. W celu pobrania ich i zaaplikowania do swojej lokalnej gałęzi wykonaj:
+
+`$ git rebase origin/<nazwa gałęzi>` komenda ta wstawi wszystkie brakujące zmiany pomiędzy twoje a część wspólną, jeśli pojawią się konflikty zostaniesz o tym poinformowany.
+### Rozwiązujemy konflikty
+Rzeczą normalną są konflikty pomiędzy wersjami nad którymi pracuje się równolegle (na różnych gałęziach) należy sobie umieć z nimi radzić. Sam do rozwiązywania konfliktów używam narzędzi posiadających interfejs graficzny, najczęściej jest to narzędzie wbudowane w edytor kodu. Po rozwiązaniu konfliktu kontynuuj rebase:
+
+`$ git rebase --continue`
 ### Tworzymy Pull request
+Kiedy zakończyłeś pracę (lub chcesz skonsultować swoje zmiany), wysłałeś wszystkie zmiany na serwer zdalny przychodzi czas by podzielić się swoją pracą z resztą zespołu i zdecydować o włączeniu jej do gałęzi głównej (master). Z panelu [pull requests](https://github.com/dataworkshop/dw-cracow-project/pulls) można utworzyć nowy klikając przycisk `New pull request`. Następnie wybrać z której gałęzi zmiany mają być wysłane na master i kliknąć w `Create pull request`.
+
+Poinformuj zespół że powstał nowy Pull request. Po pozytywnym przeglądzie taki request zostaje włączony do gałęzi głównej.
 
 ## Setup kluczy
 
@@ -211,9 +225,9 @@ $ less gh_win_rsa.pub
 8. Wprowadź nazwę która dobrze określa klucz oraz klucz
 9. Zatwierdź klikając Add SSH key
 
-# Nasz flow
+# Nasze zasady pracy z repozytorium
 
-- pod /personal/username/notebooks każdy ma swoje notesy
-- każdy tworzy swoje brancze robocze na których pracuje dopóki nie uzna że może wejść do brancha głównego
-- merge z notebooków nie wymaga przeglądu
-- merge kodu głównego wymaga przeglądu i akceptacji przynajmniej jednej inne osoby
+1. Pod `/personal/username/` każda osoba może trzymać swoje rzeczy które weryfikuje przed użyciem ich w kodzie głównym. W szczególności katalog `notebooks`.
+2. Każdy tworzy swoje gałęzie robocze na których pracuje dopóki nie uzna że może wejść do brancha głównego (mastera)
+3. Pull request z notebooków nie wymaga przeglądu
+4. Pull request kodu głównego wymaga przeglądu i akceptacji przynajmniej jednej inne osoby
