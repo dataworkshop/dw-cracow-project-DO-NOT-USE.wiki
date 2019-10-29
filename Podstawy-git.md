@@ -10,7 +10,7 @@ I gratuluje masz zainstalowanego gita ;]
 Na Windows zalecam używanie git bash
 
 ## git to nie github
-Git jest narzędziem które pozwala zarządzać, współdzielić wersje kodu oprogramowania. Git tak jak inne systemy dostępne poprzez internet potrzebuje serwera na którym mogą komunikować się klienci (czyli my). Git umożliwia utworzenie takiego repozytorium w którym znajdują się wyłącznie informacje o powstałych zmianach. Tak umieszczone repozytorium staje się naszym zdalnym repozytorium z którego mogą korzystać osoby w zespole. Problemem jest to że ktoś musiałby udostępnić swój serwer na takie repozytorium. 
+Git jest narzędziem które pozwala zarządzać, współdzielić wersje kodu oprogramowania. Git tak jak inne systemy dostępne poprzez internet potrzebuje serwera z którym mogą komunikować się klienci (czyli my). Git umożliwia utworzenie takiego repozytorium w którym znajdują się wyłącznie informacje o powstałych zmianach. Tak umieszczone repozytorium staje się naszym zdalnym repozytorium z którego mogą korzystać osoby w zespole. Problemem jest to że ktoś musiałby udostępnić swój serwer na takie repozytorium. 
 
 Tą właśnie potrzebę realizuje github. W skrócie github jest serwerem który hostuje zdalne repozytorium gita z którym mogą się łączyć wszystkie osoby które uczestniczą w projekcie. Github na tym nie poprzestaje i dodaje różne dodatkowe opcje które są związane z samym prowadzeniem projektu.
 
@@ -57,7 +57,7 @@ remote: Total 104 (delta 27), reused 48 (delta 6), pack-reused 0
 Receiving objects: 100% (104/104), 40.44 KiB | 583.00 KiB/s, done.
 Resolving deltas: 100% (27/27), done.
 ```
-Repozytorium projekt zostało pobrane do ciebie na komputer i połączone z repozytorium zdalnym (na githubie).
+Repozytorium projektu zostało pobrane do ciebie na komputer i połączone z repozytorium zdalnym (na githubie).
 
 ### Gałęzie (branch) w SCM
 Używając narzędzia do kontroli wersji pracujemy na gałęziach (branch) pierwszą gałęzią jest master to tu jest nasza główna wersja projektu. Do tworzenia nowej wersji, do pracy nad nową funkcjonalnością będziemy używać innych gałęzi które ostatecznie zostaną złączone z naszą główną gałęzią. Dzięki temu możemy mieć rozpoczętą pracę nad różnymi funkcjonalnościami lub różnymi wersjami tej samej funkcjonalności równocześnie nie zaburzając działania gałęzi głównej (mastera). 
