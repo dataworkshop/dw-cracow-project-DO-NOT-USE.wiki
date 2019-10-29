@@ -9,58 +9,6 @@ I gratuluje masz zainstalowanego gita ;]
 
 Na Windows zalecam używanie git bash
 
-## Setup kluczy
-
-Ten krok nie jest konieczny ale uważam że łatwiej łączyć się poprzez ssh niż https. Jeśli wolisz podawać username i hasło do połączenia z git możesz pominąć ten krok.
-
-### Utworzenie klucza
-
-Poniższe instrukcje zostały zaczerpnięte z [oficjalnej strony github](https://help.github.com/en/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
-
-Do dzieła:
-
-1. Uruchom Git Bash.
-
-2. Wykonaj (wklej) poniższe polecenie:
-
-`$ ssh-keygen -t rsa -b 4096 -C "twoj.adres@domena.com"`
-
-> Generating public/private rsa key pair.
-
-3. Zostaniesz poproszony o podanie lokalizacji do zapisu: "Enter a file in which to save the key," wciśnięcie Enter spowoduje zapis w domyślnej lokalizacji.
-
-> Enter a file in which to save the key (/c/Users/you/.ssh/id_rsa):[Press enter]
-
-4. Możesz ustawić hasło zwiększając bezpieczeństwo (ale nie jest to wymagane)
-> Enter passphrase (empty for no passphrase): [Type a passphrase]
->
-> Enter same passphrase again: [Type passphrase again]
-
-### Dodanie klucza prywatnego lokalnie
-
-Uruchomienie procesu ssh-agent 
-
-`$ eval $(ssh-agent -s)`
-
-Dodanie klucza
-
-`$ ssh-add ~/.ssh/gh_win_rsa`
-
-> Identity added: /c/Users/krzys/.ssh/gh_win_rsa (krzysztof@dudeksoft.pl)
-
-### Dodanie klucza publicznego do github
-
-1. Zaloguj się na github.com
-2. Przejdź do [ustawień](https://github.com/settings/profile)
-3. Przejdź do [SSH and GPG keys](https://github.com/settings/keys)
-4. w git bash przejdź do katalogu w którym zapisałeś klucze
-5. odczytaj klucz publiczny 
-$ less gh_win_rsa.pub
-6. skopiuj całość
-7. W github kliknij New SSH key
-8. Wprowadź nazwę która dobrze określa klucz oraz klucz
-9. Zatwierdź klikając Add SSH key
-
 ## Ustaw kim jesteś
 Ustaw informacje kim jesteś by każdy w zespole wiedział kto wykonał zmianę.
 
@@ -166,6 +114,58 @@ Kiedy chcemy również pobrać informacje o gałęziach które zostały już usu
 ### Rozwiązujemy konflikty
 
 ### Tworzymy Pull request
+
+## Setup kluczy
+
+Ten krok nie jest konieczny ale uważam że łatwiej łączyć się poprzez ssh niż https. Jeśli wolisz podawać username i hasło do połączenia z git możesz pominąć ten krok.
+
+### Utworzenie klucza
+
+Poniższe instrukcje zostały zaczerpnięte z [oficjalnej strony github](https://help.github.com/en/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+
+Do dzieła:
+
+1. Uruchom Git Bash.
+
+2. Wykonaj (wklej) poniższe polecenie:
+
+`$ ssh-keygen -t rsa -b 4096 -C "twoj.adres@domena.com"`
+
+> Generating public/private rsa key pair.
+
+3. Zostaniesz poproszony o podanie lokalizacji do zapisu: "Enter a file in which to save the key," wciśnięcie Enter spowoduje zapis w domyślnej lokalizacji.
+
+> Enter a file in which to save the key (/c/Users/you/.ssh/id_rsa):[Press enter]
+
+4. Możesz ustawić hasło zwiększając bezpieczeństwo (ale nie jest to wymagane)
+> Enter passphrase (empty for no passphrase): [Type a passphrase]
+>
+> Enter same passphrase again: [Type passphrase again]
+
+### Dodanie klucza prywatnego lokalnie
+
+Uruchomienie procesu ssh-agent 
+
+`$ eval $(ssh-agent -s)`
+
+Dodanie klucza
+
+`$ ssh-add ~/.ssh/gh_win_rsa`
+
+> Identity added: /c/Users/krzys/.ssh/gh_win_rsa (krzysztof@dudeksoft.pl)
+
+### Dodanie klucza publicznego do github
+
+1. Zaloguj się na github.com
+2. Przejdź do [ustawień](https://github.com/settings/profile)
+3. Przejdź do [SSH and GPG keys](https://github.com/settings/keys)
+4. w git bash przejdź do katalogu w którym zapisałeś klucze
+5. odczytaj klucz publiczny 
+$ less gh_win_rsa.pub
+6. skopiuj całość
+7. W github kliknij New SSH key
+8. Wprowadź nazwę która dobrze określa klucz oraz klucz
+9. Zatwierdź klikając Add SSH key
 
 # Nasz flow
 
