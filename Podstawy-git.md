@@ -1,7 +1,7 @@
 # Podstawy git
 
 ## Instalacja
-Należy pobrać plik instalacyjny z https://git-scm.com/
+Należy pobrać plik instalacyjny z https://git-scm.com/ skrót SCM (Source Code Manager) oznacza narzędzie do zarządzania wersjami kodu źródłowego.
 
 I klikamy Next Next Next ... 
 
@@ -110,6 +110,9 @@ Resolving deltas: 100% (24/24), done.
 ```
 Repozytorium projekt zostało pobrane do ciebie na komputer i połączone z repozytorium zdalnym (na githubie).
 
+### Gałęzie (branch) w SCM
+Używając narzędzia do kontroli wersji pracujemy na gałęziach (branch) pierwszą gałęzią jest master to tu jest nasza główna wersja projektu. Do tworzenia nowej wersji, do pracy nad nową funkcjonalnością będziemy używać innych gałęzi które ostatecznie zostaną złączone z naszą główną gałęzią. Dzięki temu możemy mieć rozpoczętą pracę nad różnymi funkcjonalnościami lub różnymi wersjami tej samej funkcjonalności równocześnie nie zaburzając działania gałęzi głównej (mastera). 
+
 ## Narzędzia graficzne
 Do pracy z gitem można użyć wielu narzędzie graficznych, oto kilka z nich.
 ### Zintegrowane z PyCharm
@@ -121,11 +124,21 @@ Popularnym narzędziem jest [Git Kraken](https://www.gitkraken.com/). Jest on os
 ### Tortoise Git
 Starszym bratem dla Git Krakena jest [Tortoise Git](https://tortoisegit.org/).
 ## Podstawowe operacje w konsoli
-
+Można też pozostać przy git bash i bezpośrednio z jego pomocą wykonywać interakcje z repozytorium.
 ### Pobieramy informacje o zmianach
+Kiedy już pobrałeś repozytorium będziesz musiał pobierać zmiany z repozytorium zdalnego w celu zachowania synchronizacji z zmianami jakie wprowadziły pozostałe osoby w zespole.
 
+Do pobrania zmian służy komenda 
+
+`$ git fetch`
+
+pobiera ona zmiany i prezentuje informacje o tym które gałęzie się zmieniły. Uwaga komenda ta nie powoduje natychmiastowego zaaplikowania tych zmian na twoje lokalne gałęzie.
+
+* kiedy chcemy również pobrać informacje o gałęziach które zostały już usunięte używamy
+
+`$ git fetch --prune`
 ### Pobieramy zmiany i dodajemy je do swojej kopi lokalnej
-
+`$ git pull`
 ### Tworzymy swoją lokalną gałąź
 
 ### Dodajemy zmiany do lokalnej gałęzi
