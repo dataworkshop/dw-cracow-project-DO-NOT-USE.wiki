@@ -117,15 +117,43 @@ Po wykonaniu zmian trzeba dodać je do listy rzeczy które będą częścią now
 `$ git commit --amend` - pozwala zmodyfikować ostatni przyrost, zarówno co do zmian zawartych w nim jak i wiadomości.
 
 ### Resetujemy stan lokalnej gałęzi
+Gdy dodałeś jakąś zmianę za dużo czy też po prostu błędnie możesz zresetować stan staging area. Służy do tego
 
+`$ git reset @`
+
+`@` która się tu pojawia oznacza najbardziej aktualny stan (wersja) względem lokalnego brancha. Można tu podać którego pliku reset ma dotyczyć.
+
+Wersja z usunięciem zmian (przywróceniem poprzedniej wersji), używać rozważnie:
+
+`$ git reset @ --hard`
 ### Cofamy commit
+Zdarzyć się może że przyrost który został utworzony należy wycofać, służy do tego:
+
+`$ git revert <commit>` w miejscu `<commit>` należy wskazać który przyrost ma być cofnięty lub jaki zakres przyrostów.
 
 ### Wysyłamy lokalne zmiany na serwer zdalny (github)
+Kiedy uznasz że nasza praca lokalna powinna znaleźć się na serwerze zdalnym wykonaj polecenia:
+
+`$ git push -u origin <nazwa gałęzi>` - w miejscu `<nazwa gałęzi>` należy wskazać co chcesz wysłać na serwer zdalny. Tego polecenia użyj gdy po raz pierwszy wysyłasz zmiany i lokalna gałąź nie ma powiązania z gałęzią zdalną.
+
+Kiedy wgrywasz kolejny stan do gałęzi która jest już u ciebie powiązana z serwerem zdalnym wystarczy zrobić:
+
+`$git push`
+
+Ważne by pamiętać że gdy na danej gałęzi nie pracujesz sam to przed wysłaniem należy pobrać zmiany znajdujące się na repozytorium zdalnym.
 
 ### Sprawdzamy stan naszych gałęzi lokalnych
+Przed sprawdzeniem stanu synchronizacji pobierz aktualny stan repozytorium zdalnego
+
 `$ git fetch --prune`
 
+A następnie wyświetl informacje
+
 `$ git branch -vv`
+
+```
+* master 70ccfdb [origin/master] Update README.md
+```
 
 ### Rozwiązujemy konflikty
 
