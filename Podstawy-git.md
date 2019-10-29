@@ -92,6 +92,7 @@ Poleceniem które nie tylko pobierze informacje o zmianach ale również doda te
 `$ git pull`
 ### Tworzymy swoją lokalną gałąź
 W celu rozpoczęcia pracy nad nową wersją utwórz lokalną gałąź na której wykonasz zmiany i będziesz mógł przedstawić je reszcie zespołu w postaci pull requestu.
+
 `$ git checkout -b new-branch-name`
 ### Sprawdzamy jakie są zmiany
 W celu wyświetlenia listy zmienionych plików stosujemy
