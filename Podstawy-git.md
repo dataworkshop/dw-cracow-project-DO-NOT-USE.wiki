@@ -9,6 +9,11 @@ I gratuluje masz zainstalowanego gita ;]
 
 Na Windows zalecam używanie git bash
 
+## git to nie github
+Git jest narzędziem które pozwala zarządzać, współdzielić wersje kodu oprogramowania. Git tak jak inne systemy dostępne poprzez internet potrzebuje serwera na którym mogą komunikować się klienci (czyli my). Git umożliwia utworzenie takiego repozytorium w którym znajdują się wyłącznie informacje o powstałych zmianach. Tak umieszczone repozytorium staje się naszym zdalnym repozytorium z którego mogą korzystać osoby w zespole. Problemem jest to że ktoś musiałby udostępnić swój serwer na takie repozytorium. 
+
+Tą właśnie potrzebę realizuje github. W skrócie github jest serwerem który hostuje zdalne repozytorium gita z którym mogą się łączyć wszystkie osoby które uczestniczą w projekcie. Github na tym nie poprzestaje i dodaje różne dodatkowe opcje które są związane z samym prowadzeniem projektu.
+
 ## Ustaw kim jesteś
 Ustaw informacje kim jesteś by każdy w zespole wiedział kto wykonał zmianę.
 
@@ -31,30 +36,26 @@ Masz już ustawionego gita, to teraz przejdź do katalogu w którym będziesz mi
 
 `$ cd ~/projects/dw-projects`
 
-W przeglądarce otwórz [repozytorium](https://github.com/dataworkshop/dw-cracow-project) i kliknij zielony przycisk `Clone or download`. Wybierz `Use SSH` i kliknij ikonę kopiowania do schowka.
+W przeglądarce otwórz [repozytorium](https://github.com/dataworkshop/dw-cracow-project) i kliknij zielony przycisk `Clone or download`. Kliknij ikonę kopiowania do schowka.
 
 W git bash wpisz:
 
-`$ git clone git@github.com:dataworkshop/dw-cracow-project.git` gdzie `git@github.com:dataworkshop/dw-cracow-project.git` zostało wklejone z schowka.
+`$ git clone https://github.com/dataworkshop/dw-cracow-project.git` gdzie `https://github.com/dataworkshop/dw-cracow-project.git` zostało wklejone z schowka. Zostaniesz poproszony o swój username i hasło z githuba.
+
+Lub
+
+`$ git clone https://username@github.com/dataworkshop/dw-cracow-project.git` gdzie `username` to twój username z githuba a `github.com/dataworkshop/dw-cracow-project.git` zostało wklejone z schowka. Zostaniesz poproszony o swoje hasło z githuba.
 
 ```
 krzys@DESKTOP-7UDV4G0 MINGW64 ~/projects/dev/py/dw-projects
-$ git clone git@github.com:dataworkshop/dw-cracow-project.git
+$ git clone https://username@github.com/dataworkshop/dw-cracow-project.git
 Cloning into 'dw-cracow-project'...
-```
-Dodajemy github do listy znanych hostów
-```
-The authenticity of host 'github.com (140.82.118.3)' can't be established.
-RSA key fingerprint is SHA256:nThbg6kXUpJWGl7E1IGOCspRomTxdCARLviKw6E5SY8.
-Are you sure you want to continue connecting (yes/no)? y
-Please type 'yes' or 'no': yes
-Warning: Permanently added 'github.com,140.82.118.3' (RSA) to the list of known hosts.
-remote: Enumerating objects: 94, done.
-remote: Counting objects: 100% (94/94), done.
-remote: Compressing objects: 100% (78/78), done.
-remote: Total 94 (delta 24), reused 38 (delta 3), pack-reused 0
-Receiving objects: 100% (94/94), 39.14 KiB | 354.00 KiB/s, done.
-Resolving deltas: 100% (24/24), done.
+remote: Enumerating objects: 104, done.
+remote: Counting objects: 100% (104/104), done.
+remote: Compressing objects: 100% (83/83), done.
+remote: Total 104 (delta 27), reused 48 (delta 6), pack-reused 0
+Receiving objects: 100% (104/104), 40.44 KiB | 583.00 KiB/s, done.
+Resolving deltas: 100% (27/27), done.
 ```
 Repozytorium projekt zostało pobrane do ciebie na komputer i połączone z repozytorium zdalnym (na githubie).
 
