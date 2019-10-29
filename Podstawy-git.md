@@ -170,6 +170,6 @@ $ less gh_win_rsa.pub
 # Nasz flow
 
 - pod notebooks każdy ma swoje notesy
-- każdy tworzy swoje brancze robocze na których pracuje do puki nie uzna że może wejść do brancha głównego
+- każdy tworzy swoje brancze robocze na których pracuje dopóki nie uzna że może wejść do brancha głównego
 - merge z notebooków nie wymaga przeglądu
 - merge kodu głównego wymaga przeglądu i akceptacji przynajmniej jednej inne osoby
