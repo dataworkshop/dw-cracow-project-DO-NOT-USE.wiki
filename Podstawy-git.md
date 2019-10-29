@@ -1,4 +1,4 @@
-# git 101
+# Podstawy git
 
 ## Instalacja
 Należy pobrać plik instalacyjny z https://git-scm.com/
@@ -115,11 +115,11 @@ Do pracy z gitem można użyć wielu narzędzie graficznych, oto kilka z nich.
 ### Zintegrowane z PyCharm
 PyCharm posiada integracje z git. [Tutaj](https://www.jetbrains.com/help/pycharm/using-git-integration.html) możesz poczytać jak korzystać z Version Control w PyCharm
 ### Dodatek do VS Code
-
+VS Code również posiada wsparcie dla git, [szczegóły pod tym linkiem.](https://code.visualstudio.com/docs/editor/versioncontrol)
 ### Git Kraken
-
-### Git Tortoise
-
+Popularnym narzędziem jest [Git Kraken](https://www.gitkraken.com/). Jest on osobnym programem który zajmuje się jedynie zarządzaniem repozytorium.
+### Tortoise Git
+Starszym bratem dla Git Krakena jest [Tortoise Git](https://tortoisegit.org/).
 ## Podstawowe operacje w konsoli
 
 ### Pobieramy informacje o zmianach
