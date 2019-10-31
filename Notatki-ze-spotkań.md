@@ -15,7 +15,7 @@ Po spotkaniu wstępnie ustaliliśmy:
 - nie zapominamy o tym że możemy się też spotkać "przy piwie", prezentacyjnie albo po prostu żeby pogadać, niekoniecznie zawsze warsztatowo
 
 ### Zadanie domowe
-- dołączyć do kanału #project_krakow gdyż tam będą właściwe informacje na temat projektu
+- dołączyć do kanału [#project_krakow](https://dataworkshopclub.slack.com/messages/CPGFQP5ML) gdyż tam będą właściwe informacje na temat projektu
 - zainstalować Git i przygotować własną kopię repozytorium 
 - założyć sobie konto na GitHub (kto jeszcze nie ma) i podać swój login - dopiszemy do listy współpracowników w projekcie GitHub
 - założyć w swoim lokalnym repozytorium swój własny branch a następnie katalog /personal/[tutaj Twoj nick lub imie i nazwisko] na trzymanie swoich prywatnych kawałków kodu
