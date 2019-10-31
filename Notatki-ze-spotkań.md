@@ -9,7 +9,12 @@ Obecnych 15 osób
 
 Podczas spotkania Krzysiek pokazał jak będziemy posługiwać się Gitem i GitHubem w ramach pracy nad projektem. Piotrek przedstawił krótką analizę zebranych przez siebie danych sejmowych oraz problemów na które natrafił przy wyciąganiu danych z plików PDF. Oleg pokazał narzędzia BeautifulSoup oraz Scrapy, przedstawił podstawy scrapingu (pobierania danych ze stron internetowych) wraz z problemami na które się natknął i ich rozwiązaniami. Spotkanie zakończyliśmy rozmową na temat kolejnych kroków, planu na następne spotkanie i naszych przemyśleń na temat projektów.
 
-## Zadanie domowe
+Po spotkaniu wstępnie ustaliliśmy:
+- na kolejnym spotkaniu zajmiemy się kofiguracją Git u osób które potrzebują pomocy
+- na kolejnym spotkaniu zajmiemy się pozyskiwaniem danych do projektów
+- nie zapominamy o tym że możemy się też spotkać "przy piwie", prezentacyjnie albo po prostu żeby pogadać, niekoniecznie zawsze warsztatowo
+
+### Zadanie domowe
 - dołączyć do kanału #project_krakow gdyż tam będą właściwe informacje na temat projektu
 - zainstalować Git i przygotować własną kopię repozytorium 
 - założyć sobie konto na GitHub (kto jeszcze nie ma) i podać swój login - dopiszemy do listy współpracowników w projekcie GitHub
