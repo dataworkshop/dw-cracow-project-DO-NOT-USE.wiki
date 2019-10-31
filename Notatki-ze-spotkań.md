@@ -1,5 +1,22 @@
 *Najnowsze u góry*
 
+# 2019-10-30
+Notatkę sporządził: Paweł (notatka w trakcie sporządzania, ten tekst zostnie usunięty kiedy będzie gotowa)
+Obecnych 15 osób
+
+## Cel spotkania
+- pokazanie czym i jak będziemy się posługiwać w pierwszej części projektu (git, podstawy scrapingu)
+
+Podczas spotkania Krzysiek pokazał jak będziemy posługiwać się Gitem i GitHubem w ramach pracy nad projektem. Piotrek przedstawił krótką analizę zebranych przez siebie danych sejmowych oraz problemów na które natrafił przy wyciąganiu danych z plików PDF. Oleg pokazał narzędzia BeautifulSoup oraz Scrapy, przedstawił podstawy scrapingu (pobierania danych ze stron internetowych) wraz z problemami na które się natknął i ich rozwiązaniami.
+
+## Zadanie domowe
+- dołączyć do kanału #project_krakow gdyż tam będą właściwe informacje na temat projektu
+- zainstalować Git i przygotować własną kopię repozytorium 
+- założyć sobie konto na GitHub (kto jeszcze nie ma) i podać swój login - dopiszemy do listy współpracowników w projekcie GitHub
+- założyć w swoim lokalnym repozytorium swój własny branch a następnie katalog /personal/[tutaj Twoj nick lub imie i nazwisko] na trzymanie swoich prywatnych kawałków kodu
+- zadanie z gwiazdką - próbować scrapingu
+- polecana lektura - Jak pobierać dane "delikatnie" [How to Crawl the Web Politely](https://blog.scrapinghub.com/2016/08/25/how-to-crawl-the-web-politely-with-scrapy) 
+
 # 2019-10-15
 Notatkę sporządził: Paweł
 
