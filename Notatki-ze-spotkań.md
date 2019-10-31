@@ -7,7 +7,7 @@ Obecnych 15 osób
 ## Cel spotkania
 - pokazanie czym i jak będziemy się posługiwać w pierwszej części projektu (git, podstawy scrapingu)
 
-Podczas spotkania Krzysiek pokazał jak będziemy posługiwać się Gitem i GitHubem w ramach pracy nad projektem. Piotrek przedstawił krótką analizę zebranych przez siebie danych sejmowych oraz problemów na które natrafił przy wyciąganiu danych z plików PDF. Oleg pokazał narzędzia BeautifulSoup oraz Scrapy, przedstawił podstawy scrapingu (pobierania danych ze stron internetowych) wraz z problemami na które się natknął i ich rozwiązaniami.
+Podczas spotkania Krzysiek pokazał jak będziemy posługiwać się Gitem i GitHubem w ramach pracy nad projektem. Piotrek przedstawił krótką analizę zebranych przez siebie danych sejmowych oraz problemów na które natrafił przy wyciąganiu danych z plików PDF. Oleg pokazał narzędzia BeautifulSoup oraz Scrapy, przedstawił podstawy scrapingu (pobierania danych ze stron internetowych) wraz z problemami na które się natknął i ich rozwiązaniami. Spotkanie zakończyliśmy rozmową na temat kolejnych kroków, planu na następne spotkanie i naszych przemyśleń na temat projektów.
 
 ## Zadanie domowe
 - dołączyć do kanału #project_krakow gdyż tam będą właściwe informacje na temat projektu
