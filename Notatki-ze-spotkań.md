@@ -1,7 +1,8 @@
 *Najnowsze u góry*
 
 # 2019-10-30
-Notatkę sporządził: Paweł (notatka w trakcie sporządzania, ten tekst zostnie usunięty kiedy będzie gotowa)
+Notatkę sporządził: Paweł
+
 Obecnych 15 osób
 
 ## Cel spotkania
