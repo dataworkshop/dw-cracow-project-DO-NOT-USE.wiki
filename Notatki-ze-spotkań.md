@@ -1,5 +1,28 @@
 *Najnowsze u góry*
 
+# 2019-11-13
+Notatkę sporządził: Paweł
+
+Obecnych 6 osób
+
+## Cel spotkania
+- przygotowanie pierwszego scrapingu danych głosowań ze strony Sejmu
+
+Podczas spotkania przygotowaliśmy kod do pobrania listy posiedzeń Sejmu - podstawy do pobierania list głosowań. Rozmawialiśmy też krótko na temat naszych oczekiwanych celów. Wśród wymienianych celów pojawiły się:
+- do projektu "z przepisami kulinarnymi"
+    - Sugerowanie potraw/dań/ciast z podobnymi składnikami 
+    - Układanie listy zakupów na podstawie przepisów z których chcemy skorzystać
+    - Dobieranie przepisów do produktów które mam w lodówce
+    - Automatyczne zamawianie produktów - jeśli na przykład jest dostępne API jakiegoś sklepu
+- do projektu "sejmowego"
+    - Przewidywanie wyników głosowań nad poszczególnymi ustawami
+    - just for fun
+    - nauka analizy danych
+W trakcie spotkania przygotowaliśmy równolegle cztery silniki do pobierania i wstępnej obróbki danych, na razie tylko z jednej strony (Głosowania na posiedzeniach ósmej kadencji). Nie ustaliliśmy planu na kolejne spotkanie.
+
+### Zadanie domowe
+- przygotować notebook który pobierze dane głosowań z 7, 8 i 9 kadencji (obecnie dostępne) i przygotuje je w ramach jednego pliku CSV z linkami do stron na których rozpisane są głosowania w poszczególnych dniach.
+
 # 2019-10-30
 Notatkę sporządził: Paweł
 
