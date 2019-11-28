@@ -1,5 +1,18 @@
 *Najnowsze u góry*
 
+# 2019-11-27
+Notatkę sporządził: Paweł
+
+Obecnych 8 osób
+
+## Cel spotkania
+- ciąg dalszy scrapingu danych głosowań ze strony Sejmu
+
+Podczas spotkania pracowaliśmy nad scrapingiem danych dotyczących konkretnych sesji parlamentu oraz konkretnych głosowań. Celem jest przygotowanie na kolejne spotkanie danych dla przynajmniej części głosowań w taki sposób, żeby dało się je analizować.
+
+### Zadanie domowe
+- przygotować listę rzeczy które chcemy wyciągnąć z danych sejmowych. Przykłady: ilość nieobecności konkretnego posła, rozkład nieobecności w czasie, rozkład głosowań w czasie itp. 
+
 # 2019-11-13
 Notatkę sporządził: Paweł
 
