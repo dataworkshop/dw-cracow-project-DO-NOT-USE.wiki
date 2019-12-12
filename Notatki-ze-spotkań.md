@@ -1,5 +1,22 @@
 *Najnowsze u góry*
 
+# 2019-12-11
+Notatkę sporządził: Paweł
+
+Obecnych 8 osób
+
+## Cel spotkania
+- badanie danych zebranych z Sejmu
+
+Podczas spotkania pracowaliśmy nad analizą danych zebranych z Sejmu. Zestaw ciekawych wykresów i wyliczeń można zobaczyć na przykład tutaj: [https://github.com/dataworkshop/dw-cracow-project/blob/master/personal/PawelDulak/data_analysis.ipynb](https://github.com/dataworkshop/dw-cracow-project/blob/master/personal/PawelDulak/data_analysis.ipynb)
+
+Opracowywanie dużej ilośći danych (ponad 6 milionów rekordów) nie było proste i czasami okazywało się trudne pod względem wydajności naszych laptopów. Pomagało dobre rozplanowanie kroków podczas analizy (najpierw zawężanie zakresu danych, później operacje arytmetyczne czy agregacja). Paweł Paszcza zwrócił uwagę że oryginalny plik z danymi jest przygotowany nieoptymalnie - za duże zmienne na małe wartości liczbowe, zmienne które były tekstem można zapisać jako kategorie - w ten sposób dało się znacznie poprawić wydajność i zmniejszyć wielkość danych w pamięci (i na dysku).
+
+Nie znaleźliśmy ciekawych pomysłów na wykorzystanie danych sejmowych do przygotowania modelu. Na kolejnych spotkaniach planujemy zwrócić się w kierunku pomysłu wykorzystania NLP do pomocy przy przygotowywaniu listy zakupów.
+
+### Zadanie domowe
+- przygotować przykłady stron z przepisami z których możemy skorzystać przy budowaniu listy zakupów - wybieramy przepisy z różnych stron i będziemy się starać na ich podstawie zbudować listę zakupów.
+
 # 2019-11-27
 Notatkę sporządził: Paweł
 
