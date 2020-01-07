@@ -1,6 +1,6 @@
 *Najnowsze u góry*
 
-# 2019-12-11
+# 2019-12-11 (#5)
 Notatkę sporządził: Paweł
 
 Obecnych 8 osób
@@ -17,7 +17,7 @@ Nie znaleźliśmy ciekawych pomysłów na wykorzystanie danych sejmowych do przy
 ### Zadanie domowe
 - przygotować przykłady stron z przepisami z których możemy skorzystać przy budowaniu listy zakupów - wybieramy przepisy z różnych stron i będziemy się starać na ich podstawie zbudować listę zakupów.
 
-# 2019-11-27
+# 2019-11-27 (#4)
 Notatkę sporządził: Paweł
 
 Obecnych 8 osób
@@ -30,7 +30,7 @@ Podczas spotkania pracowaliśmy nad scrapingiem danych dotyczących konkretnych 
 ### Zadanie domowe
 - przygotować listę rzeczy które chcemy wyciągnąć z danych sejmowych. Przykłady: ilość nieobecności konkretnego posła, rozkład nieobecności w czasie, rozkład głosowań w czasie itp. 
 
-# 2019-11-13
+# 2019-11-13 (#3)
 Notatkę sporządził: Paweł
 
 Obecnych 6 osób
@@ -53,7 +53,7 @@ W trakcie spotkania przygotowaliśmy równolegle cztery silniki do pobierania i 
 ### Zadanie domowe
 - przygotować notebook który pobierze dane głosowań z 7, 8 i 9 kadencji (obecnie dostępne) i przygotuje je w ramach jednego pliku CSV z linkami do stron na których rozpisane są głosowania w poszczególnych dniach.
 
-# 2019-10-30
+# 2019-10-30 (#2)
 Notatkę sporządził: Paweł
 
 Obecnych 15 osób
@@ -76,7 +76,7 @@ Po spotkaniu wstępnie ustaliliśmy:
 - zadanie z gwiazdką - próbować scrapingu
 - polecana lektura - Jak pobierać dane "delikatnie" [How to Crawl the Web Politely](https://blog.scrapinghub.com/2016/08/25/how-to-crawl-the-web-politely-with-scrapy) 
 
-# 2019-10-15
+# 2019-10-15 (#1)
 Notatkę sporządził: Paweł
 
 ## Cel spotkania
