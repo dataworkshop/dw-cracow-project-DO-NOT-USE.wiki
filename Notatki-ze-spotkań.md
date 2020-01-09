@@ -27,7 +27,7 @@ Strona [przepisy.pl](https://www.przepisy.pl/) prezentuje przepisy w sposób kt�
 
 Zadanie z gwiazdką: znaleźć inne strony z przepisami które podają składniki w przystępnej formie i przygotować scraper do tych stron. Zebrać dane z kilku przepisów.
 
-Dla zapracowanych, Maciek [przygotował przykładowe scrapery](https://github.com/dataworkshop/dw-cracow-project/tree/master/personal/dzieciou/recipe-scrapers)
+Dla zapracowanych, Maciek [przygotował przykładowe scrapery pracujące na Scrapy](https://github.com/dataworkshop/dw-cracow-project/tree/master/personal/dzieciou/recipe-scrapers) a Paweł [przygotował prosty scraper do przepisy.pl działający na BeautifulSoup](https://github.com/dataworkshop/dw-cracow-project/blob/master/personal/PawelDulak/recipes_shopping_list/ingrediends_scraping/scraping_przepisy_pl.ipynb)
 
 # 2019-12-11 (#5)
 Notatkę sporządził: Paweł
