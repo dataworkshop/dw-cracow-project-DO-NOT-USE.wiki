@@ -1,5 +1,34 @@
 *Najnowsze u góry*
 
+# 2020-01-08 (#6) 
+Notatkę sporządził: Paweł
+
+Obecnych 15 osób
+
+## Cel spotkania
+- Zebranie pomysłów i burza mózgów w związku z [projektem z przepisami kulinarnymi](https://github.com/dataworkshop/dw-cracow-project/wiki/Projekt-Przepisy) 
+
+Podczas spotkania zastanawialiśmy się nad krokami które chcemy podjąć w związku z projektem. Naszym celem jest przygotowanie rozwiązania, które na podstawie przepisów kulinarnych zbuduje listę zakupów. Chcemy żeby użytkownik mógł podać URLe do przepisów które chce zrealizować a nasz kod powinien znaleźć w przepisach potrzebne składniki, zebrać je w listę i odpowiednio przedstawić. Można więc roboczo podzielić pracę aplikacji na następujące etapy:
+
+1) zbieranie adresów URL do przepisów (od użytkownika)
+2) pobieranie treści przepisów i wyciąganie z nich składników potraw
+3) konsolidacja listy składników z różnych przepisów i utworzenie jednej listy zakupów
+
+W rozmowie pojawiły się różne pomysły oraz przemyślenia na temat możliwych problemów. Aby uprościć pierwsze kroki w naszej pracy, chcemy początkowo pobierać dane tylko z określonych stron z przepisami. Chodzi o takie strony które podają listę składników jako osobny blok tekstu a także w niektórych przypadkach - jasno oddzielają nazwę produktu od jego ilości (gramatury). 
+
+[Tutaj można obejrzeć więcej luźnych notatek ze spotkania](https://github.com/dataworkshop/dw-cracow-project/blob/master/personal/PawelDulak/recipes_shopping_list/20200108_recipes_project_notes.md)
+
+### Zadanie domowe
+Żeby mieć dane na których możemy zacząć pracować potrzebujemy dwóch rzeczy:
+1) stron na których przepisy są dobrze sformatowane (łatwe dla nas na początek)
+2) danych związanych ze składnikami przepisów
+Strona [przepisy.pl](https://www.przepisy.pl/) prezentuje przepisy w sposób który powinien być łatwy do obróbki. Podobnie na stronie [kuchanilidla.pl](https://kuchnialidla.pl/) składniki powinny dać się dobrze pobrać. Na zadanie macie zatem przygotować scrapper do składników przepisów i zapisać składniki z przynajmniej kilku przepisów do pliku CSV w formacie:
+`URL, nazwa_skladnika, ilosc`
+
+Zadanie z gwiazdką: znaleźć inne strony z przepisami które podają składniki w przystępnej formie i przygotować scrapper do tych stron. Zebrać dane z kilku przepisów.
+
+Dla zapracowanych, Maciek [przygotował przykładowe scrapery](https://github.com/dataworkshop/dw-cracow-project/tree/master/personal/dzieciou/recipe-scrapers)
+
 # 2019-12-11 (#5)
 Notatkę sporządził: Paweł
 
