@@ -22,10 +22,10 @@ W rozmowie pojawiły się różne pomysły oraz przemyślenia na temat możliwyc
 Żeby mieć dane na których możemy zacząć pracować potrzebujemy dwóch rzeczy:
 1) stron na których przepisy są dobrze sformatowane (łatwe dla nas na początek)
 2) danych związanych ze składnikami przepisów
-Strona [przepisy.pl](https://www.przepisy.pl/) prezentuje przepisy w sposób który powinien być łatwy do obróbki. Podobnie na stronie [kuchanilidla.pl](https://kuchnialidla.pl/) składniki powinny dać się dobrze pobrać. Na zadanie macie zatem przygotować scrapper do składników przepisów i zapisać składniki z przynajmniej kilku przepisów do pliku CSV w formacie:
+Strona [przepisy.pl](https://www.przepisy.pl/) prezentuje przepisy w sposób który powinien być łatwy do obróbki. Podobnie na stronie [kuchnialidla.pl](https://kuchnialidla.pl/) składniki powinny dać się dobrze pobrać. Na zadanie macie zatem przygotować scraper do składników przepisów i zapisać składniki z przynajmniej kilku przepisów do pliku CSV w formacie:
 `URL, nazwa_skladnika, ilosc`
 
-Zadanie z gwiazdką: znaleźć inne strony z przepisami które podają składniki w przystępnej formie i przygotować scrapper do tych stron. Zebrać dane z kilku przepisów.
+Zadanie z gwiazdką: znaleźć inne strony z przepisami które podają składniki w przystępnej formie i przygotować scraper do tych stron. Zebrać dane z kilku przepisów.
 
 Dla zapracowanych, Maciek [przygotował przykładowe scrapery](https://github.com/dataworkshop/dw-cracow-project/tree/master/personal/dzieciou/recipe-scrapers)
 
