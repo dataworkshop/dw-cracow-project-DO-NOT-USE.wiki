@@ -1,5 +1,20 @@
 *Najnowsze u góry*
 
+# 2020-01-22 (#7)
+Notatkę sporządził: Paweł
+
+Obecnych 14 osób
+
+## Cel spotkania
+- praca z danymi - składniki potraw - analiza danych, czyszczenie, grupowanie
+
+Podczas spotkania próbowaliśmy różnych podejść do grupowania składników potraw - sprawdzaliśmy czy możemy i jak możemy zautomatyzować proces grupowania podobnych składników na listę zakupów. Testowaliśmy biblioteki do badania podobieństwa ciągów znaków, czyściliśmy dane z nieprzewidzianych i niepotrzebnych informacji, szukaliśmy słów które występują w opisach produktów a nie są istotne na etapie grupowania produktów. Natrafiliśmy na wiele ciekawych zagadnień związanych z NLP - niejednoznaczności w języku, rzeczy które są "oczywiste" dla kogoś kto posługuje się językiem, ale które nie są proste do "wytłumaczenia" komputerowi. Zastanawialiśmy się jakie grupowanie produktów ma sens (po podobnych nazwach, po umiejscowieniu w sklepie - na przykład warzywa razem, jeszcze według innych kryteriów) i jakie grupowanie jesteśmy w stanie uzyskać. 
+
+Na kolejnym spotkaniu spróbujemy zbudować prosty kompletny pipeline aplikacji (szukam polskiego określenia :) ). Chodzi o to żeby zbudować taki skrypt w Pythonie (na przykład w Jupyter Notebook) który na wejściu przyjmie adresy URL przepisów które nas interesują a na wyjściu poda listę zakupów. Nie chodzi o to żeby od razu uzyskać idealne rozwiązanie, ale zbudować prosty modułowy silnik, który zajmie się pobraniem danych z adresów URL, pogrupowaniem składników i na wyjściu poda nam listę zakupów w dowolnej formie (tekst, zmienna typu lista itp). Na takiej podstawie można budować coraz lepsze rozwiązania poprzez poprawianie, doskonalenie poszczególnych podzespołów. 
+
+Zadanie domowe:
+Wyszukanie na stronie przepisy.pl zestawu przepisów które składają się w przykładowy jadłospis. Było by dobrze żeby niektóre składniki w potrawach powtarzały sie. Dzięki temu będzie można popracować dalej nad grupowaniem składników i zobaczyć jak w praktyce działają elementy naszego rozwiązania.
+
 # 2020-01-08 (#6) 
 Notatkę sporządził: Paweł
 
