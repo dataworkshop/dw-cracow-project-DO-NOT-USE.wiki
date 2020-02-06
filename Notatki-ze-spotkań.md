@@ -1,5 +1,15 @@
 *Najnowsze u góry*
 
+# 2020-02-05 (#8)
+Notatkę sporządził: Paweł
+
+Obecnych 5 osób
+
+## Cel spotkania
+W związku z innym niż spodziewany składem osobowym, zmieniliśmy plany. Staraliśmy się nabyć trochę nowej wiedzy i ugruntować to co już wiemy.
+
+Podczas spotkania pracowaliśmy nad prostym notebookiem "prognozowanie płci z imion". Zastanawialiśmy się nad tworzeniem cech i ich istotnością, sensem wykorzystania różnego typu bibliotek, dodawania lub usuwania cech itp. Rozmawialiśmy też o konkursach na Kaggle. 
+
 # 2020-01-22 (#7)
 Notatkę sporządził: Paweł
 
