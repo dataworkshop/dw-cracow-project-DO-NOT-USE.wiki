@@ -1,5 +1,23 @@
 *Najnowsze u góry*
 
+# 2020-02-19 (#9)
+Notatkę sporządził: Paweł
+
+Obecnych 12 osób
+
+## Cel spotkania
+W pierwszej części spotkania Maciek przedstawił biblioteki NLP - stemmer i lematyzator, w drugiej zastanawialiśmy się nad pipeline dla naszego projektu z przepisami kulinarnymi, w trzeciej pracowaliśmy nad elementami pipeline. 
+
+Na początku spotkania Maciek [https://github.com/dzieciou](https://github.com/dzieciou) przedstawił nam stemmer i lematyzator działające w języku polskim. Posłuchaliśmy o ich wadach i zaletach, zobaczyliśmy w jaki sposób pracują. Zastanawialiśmy się jak mogą się przydać w realizacji naszego projektu kulinarnego.
+
+W drugiej części spotkania układaliśmy pipeline aplikacji która z przepisów kulinarnych przygotuje listę zakupów. Szukaliśmy pomysłów i możliwych rozwiązań dla poszczególnych kroków w pracy takiej aplikacji. Dzieliliśmy się zadaniami (na pierwszy ogień - pluginy do Firefox i Chrome do zbierania URLi przepisów, prosty skrypt serwerowy odbierający dane z pluginu i odsyłający listę zakupów, scrappery do różnych stron z przepisami).
+
+W ostatniej części spotkania pracowaliśmy w podgrupach nad pluginami i scrapperami.
+
+Zadanie domowe: 
+* poszukać stron z przepisami, strony dwóch typów - takie które mają wydzieloną listę składników potrawy oraz taką w których takiej wydzielonej listy nie ma. Zanotować adresy tych stron i kilku przykładowych przepisów.
+* w miarę możliwości napisać scraper do jednej lub kilku takich stron.
+
 # 2020-02-05 (#8)
 Notatkę sporządził: Paweł
 
